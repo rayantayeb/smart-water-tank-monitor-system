@@ -1,0 +1,8 @@
+# Arduino IDE and local build artifacts
+*.hex
+*.elf
+*.bin
+*.map
+build/
+.cache/
+.DS_Store
